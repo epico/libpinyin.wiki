@@ -20,7 +20,7 @@ Proposals of new n-gram model format
         * \data, the begin of the data.
 	allowed tag: model (interpolation/back-off)
         * \end, the end of data.
-        * <n>-gram, begin of n-gram where n is from <n>:
+        * \<n>-gram, begin of n-gram where n is from <n>:
           \<n>-gram {tagname tagvalue}+
           possible tags are count, how many items.
           This affects the following line types: \<n>-param, \item.
@@ -31,32 +31,37 @@ Proposals of new n-gram model format
         * \item a single item in n-gram, followed by n normal words which depends on \<n>-gram, additional tagnames and tagvalues are possible.
 
 3. Examples:
+```text
 	1. interplotion
-   	\data model interpolation
-	\1-gram count 100
-	\0-param lambda-interpolation 0.6711
-	\item <start> count 66
+	\\data model interpolation
+	\\1-gram count 100
+	\\0-param lambda-interpolation 0.6711
+	\\item <start> count 66
 	...
 
-	\2-gram count 2000
-	\item 中国 人 count 100
+	\\2-gram count 2000
+	\\item 中国 人 count 100
 	...
-	\end
+	\\end
 
 	2. back-off
-	\data model back-off
-	\1-gram count 100 
-	\item <start> freq 0.066 bow 0.1 back-off-level 0 back-off-index 0
+	\\data model back-off
+	\\1-gram count 100 
+	\\item <start> freq 0.066 bow 0.1 back-off-level 0 back-off-index 0
 	...
-	\2-gram count 2000
-	\item 中国 人 freq 0.1 bow 0.2 back-off-level 1 back-off-index 3355
+	\\2-gram count 2000
+	\\item 中国 人 freq 0.1 bow 0.2 back-off-level 1 back-off-index 3355
 	...
-	\3-gram count 10000
-	\item <start> 中国 人 freq 0.2 back-off-level 2 back-off-index 2000
-	\end
+	\\3-gram count 10000
+	\\item <start> 中国 人 freq 0.2 back-off-level 2 back-off-index 2000
+	\\end
+```
+
 4. tools:
+```text
     1. export tools for exporting from interpolations and back-off model.
     2. import tools for importing to various models, produce error when missing required tagname or tagvalue.
+```
 
 Refer URL:
 http://www-speech.sri.com/projects/srilm/manpages/ngram-format.5.html
