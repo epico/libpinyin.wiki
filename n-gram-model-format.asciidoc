@@ -1,3 +1,5 @@
+Proposals of new n-gram model format
+
 1. Goals
    a. a formal n-gram model textual format for exchanging, as required by the policy of Fedora, Debian etc.
    b. extensible, even when new smoothing methods added to n-gram or doing prune, the n-gram format is still the same.
