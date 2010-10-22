@@ -5,7 +5,7 @@ Note: this document is provided for interested users and developers to try libpi
       . create data sub-directory in libpinyin;
       . download pinyin-tables.tar.gz and interpolation.model.text.gz from github.com/epico;
       . extracts all textual format model files from pinyin-tables.tar.gz and interpolation.model.text.gz into data sub-directory;
-      . run utils/storage/gen_binary_files to generate binary tables.
+      . run "utils/storage/gen_binary_files" to generate binary tables.
       . run "./import_interpolation < ../../data/interpolation.model.text" to generate binary bi-gram model file.
 
 == 2. Try the intelligent pinyin to characters conversion.
