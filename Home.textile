@@ -3,3 +3,5 @@ h1. Welcome to the libpinyin wiki!
 h2. Content
 
 [[n-gram model format|n-gram-model-format]]
+
+[[libpinyin Internal|libpinyin-Internal]]
