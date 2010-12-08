@@ -5,3 +5,5 @@ h2. Content
 [[n-gram model format|n-gram-model-format]]
 
 [[libpinyin Internal|libpinyin-Internal]]
+
+[[Pinyin Parser Survey|Pinyin-Parser-Survey]]
