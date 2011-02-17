@@ -21,8 +21,10 @@ Note: the task order is unimportant.
 == tasks for sunpinyin backward compatibility:
 
 1. support for bow value of back-off model.
+```text
 a. an inherited class from n-gram.
 b. or re-write a new n-gram class for back-off model.
+```
 2. computing bow value, and store it in a sub-class of n-gram.
 3. Back-off pinyin lookup algorithms.
 4. Entropy-based pruning. (maybe optional)
