@@ -11,7 +11,7 @@ h1. 2. Syntax of new n-gram model format
 h2.   a. token
 
       # line type: from beginning of every line, with leading "\". this is used to claim which kind of data current line has.
-      # <...>: used for special token, like <english>, <unknown>, <start>, <end>..., which represents english word, unknown word, start of the line, end of the line.
+      # <...>: used for special token, like &lt;english&gt;, &lt;unknown&gt;, &lt;start&gt;, &lt;end&gt;..., which represents english word, unknown word, start of the line, end of the line.
       # normal word, which follows the line type, the number of normal words is dictated by the line type.
       # tagname tagvalue, these tokens follows normal word, and always appears as a pair, we treat this as a hash. (this is extensible.)
       # "...": this can be used in special token, normal word, tagname tagvalue, only when you need input escape string sequence.
@@ -23,15 +23,15 @@ h2.   b. grammar
         # \data, the begin of the data.
 	allowed tag: model (interpolation/back-off)
         # \end, the end of data.
-        # \<n>-gram, begin of n-gram where n is from <n>:
-          \<n>-gram {tagname tagvalue}+
+        # \&lt;n&gt;-gram, begin of n-gram where n is from &lt;n&gt;:
+          \&lt;n&gt;-gram {tagname tagvalue}+
           possible tags are count, how many items.
-          This affects the following line types: \<n>-param, \item.
-          The allowed \<n>-param is from 0 to n-1, where n from <n>-gram.
-        # \<n>-param, describes additional param for n-gram, like bow value in back-off model.
-          \<n>-param is followed by n normal word, when n is zero no normal word following.
+          This affects the following line types: \&lt;n&gt;-param, \item.
+          The allowed \&lt;n&gt;-param is from 0 to n-1, where n from &lt;n&gt;-gram.
+        # \&lt;n&gt;-param, describes additional param for n-gram, like bow value in back-off model.
+          \&lt;n&gt;-param is followed by n normal word, when n is zero no normal word following.
           additional tagnames and tagvalues is possible.
-        # \item a single item in n-gram, followed by n normal words which depends on \<n>-gram, additional tagnames and tagvalues are possible.
+        # \item a single item in n-gram, followed by n normal words which depends on \&lt;n&gt;-gram, additional tagnames and tagvalues are possible.
 
 h1. 3. Examples:
 ```text
