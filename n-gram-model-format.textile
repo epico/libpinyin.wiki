@@ -59,9 +59,9 @@ h1. 3. Examples:
 	\\end
 
 	3. k mixture model
-	\\data model "k mixture model" count 1000 N 10
+	\\data model "k mixture model" count 1000 N 10 total_freq 1100
 	\\1-gram
-	\\item <start> count 50
+	\\item <start> count 50 freq 51
 	...
 	\\2-gram
 	\\item 你好 啊 count 3 T 3 N_n_0 2 n_1 1 Mr 2
