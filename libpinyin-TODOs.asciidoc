@@ -1,22 +1,25 @@
 libpinyin TODOs
 
 == TODO items:
-1. Textual n-gram model format for exchanging and distributing. (interpolation model
-finished.)
-2. Dynamic adjust phrase positions according to the previous word.
-3. input in keystroke sequence, and output a list of candidate word. (maybe in ibus-pinyin)
-4. write n-gram sentence segment to bootstrap phrase generation. (in progress.)
-5. more flexible n-gram storage format for prune purpose.
-6. write various pruning tools, distribution-based pruning is in plan, in order to reduce the
-n-gram model size after large web-content learning. (requires item 5.)
+2. Dynamic adjust phrase positions according to the previous word. (maybe in input method engine.)
+3. input in keystroke sequence, and output a list of candidate word. (maybe in input method engine.)
 7. better fuzzy pinyin support.
 8. use get_surrendering_text to provide better words candidates.
-9. large web raw corpus training.
 10. try to support fuzzy pinyin segment.
 11. Berkeley database replacement. (more compact space)
 12. Tri-gram support.
 
 Note: the task order is unimportant.
+
+== In Progress Items:
+1. Textual n-gram model format for exchanging and distributing. (interpolation model and k mixture model
+finished.)
+4. write n-gram sentence segment to bootstrap phrase generation. (in progress.)
+5. more flexible n-gram storage format for prune purpose. (in progress.)
+6. write various pruning tools, distribution-based pruning is in plan, in order to reduce the
+n-gram model size after large web-content learning. ( in progress.)
+9. large web raw corpus training. (next step in plan.)
+
 
 == tasks for sunpinyin backward compatibility:
 
