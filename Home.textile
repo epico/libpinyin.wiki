@@ -10,6 +10,8 @@ h2. Content
 
 [[Pinyin Parser Survey|Pinyin-Parser-Survey]]
 
+[[libpinyin playground|libpinyin-playground]]
+
 h2. Mailing list:
 
 [[http://groups.google.com/group/libpinyin]]
