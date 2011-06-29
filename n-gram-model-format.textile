@@ -45,7 +45,8 @@ h1. 3. Examples:
 	\\item 中国 人 count 100
 	...
 	\\end
-
+```
+```text
 	2. back-off
 	\\data model back-off
 	\\1-gram count 100 
@@ -57,7 +58,8 @@ h1. 3. Examples:
 	\\3-gram count 10000
 	\\item <start> 中国 人 freq 0.2 back-off-level 2 back-off-index 2000
 	\\end
-
+```
+```text
 	3. k mixture model
 	\\data model "k mixture model" count 1000 N 10 total_freq 1100
 	\\1-gram
