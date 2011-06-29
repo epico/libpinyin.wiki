@@ -15,3 +15,8 @@ h2. Content
 h2. Mailing list:
 
 [[http://groups.google.com/group/libpinyin]]
+
+
+h2. Slide:
+
+[[http://www.slideshare.net/pengewu/libpinyin]]
