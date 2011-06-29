@@ -34,8 +34,9 @@ h2.   b. grammar
         # \item a single item in n-gram, followed by n normal words which depends on \&lt;n&gt;-gram, additional tagnames and tagvalues are possible.
 
 h1. 3. Examples:
+
+h2.   a. interplotion
 ```text
-	1. interplotion
 	\\data model interpolation
 	\\1-gram count 100
 	\\0-param lambda-interpolation 0.6711
@@ -46,8 +47,9 @@ h1. 3. Examples:
 	...
 	\\end
 ```
+
+h2.   b. back-off
 ```text
-	2. back-off
 	\\data model back-off
 	\\1-gram count 100 
 	\\item <start> freq 0.066 bow 0.1 back-off-level 0 back-off-index 0
@@ -59,8 +61,9 @@ h1. 3. Examples:
 	\\item <start> 中国 人 freq 0.2 back-off-level 2 back-off-index 2000
 	\\end
 ```
+
+h2.   c. k mixture model
 ```text
-	3. k mixture model
 	\\data model "k mixture model" count 1000 N 10 total_freq 1100
 	\\1-gram
 	\\item <start> count 50 freq 51
