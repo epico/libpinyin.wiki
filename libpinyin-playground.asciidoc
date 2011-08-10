@@ -1,4 +1,6 @@
-Note: this document is provided for interested users and developers to try libpinyin - library to deal with pinyin. This is a preview version, the 0.3.x series will come soon.
+Note: this document is provided for interested users and developers to try libpinyin.
+
+This is a preview version, the 0.3.x series will come soon.
 
 == 1. How to prepare the data file for libpinyin.
 
