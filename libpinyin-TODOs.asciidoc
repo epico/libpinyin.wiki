@@ -14,11 +14,11 @@ Note: the task order is unimportant.
 == In Progress Items:
 1. Textual n-gram model format for exchanging and distributing. (interpolation model and k mixture model
 finished.)
-4. write n-gram sentence segment to bootstrap phrase generation. (in progress.)
-5. more flexible n-gram storage format for prune purpose. (in progress.)
+4. write n-gram sentence segment to bootstrap phrase generation. (ngseg done.)
+5. more flexible n-gram storage format for prune purpose. (flexible n-gram done.)
 6. write various pruning tools, distribution-based pruning is in plan, in order to reduce the
-n-gram model size after large web-content learning. ( in progress.)
-9. large web raw corpus training. (next step in plan.)
+n-gram model size after large web-content learning. (in progress.)
+9. large web raw corpus training. (in progress.)
 
 
 == tasks for sunpinyin backward compatibility:
