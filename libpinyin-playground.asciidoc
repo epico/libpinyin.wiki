@@ -14,5 +14,5 @@ This is a preview version, the 0.3.x series will come soon.
 
 == 2. Try the intelligent pinyin to characters conversion.
 
-* enter "tests/lookup/" sub-directory, then try "test_simple_lookup";
+* enter "tests/" sub-directory, then try "./test_pinyin";
 * try other tools in tests sub-directory.
