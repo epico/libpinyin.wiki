@@ -19,3 +19,7 @@ h2. Mailing list:
 h2. Slide:
 
 [[http://www.slideshare.net/pengewu/libpinyin]]
+
+h2. Mirror of Downloads:
+
+[[http://sourceforge.net/projects/libpinyin/files/]]
