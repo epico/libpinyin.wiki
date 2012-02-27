@@ -3,7 +3,6 @@ libpinyin TODOs
 == TODO items:
 2. Dynamic adjust phrase positions according to the previous word. (maybe in input method engine.)
 3. input in keystroke sequence, and output a list of candidate word. (maybe in input method engine.)
-7. better fuzzy pinyin support.
 8. use get_surrendering_text to provide better words candidates.
 10. try to support fuzzy pinyin segment.
 11. Berkeley database replacement. (more compact space)
@@ -14,11 +13,14 @@ Note: the task order is unimportant.
 == In Progress Items:
 1. Textual n-gram model format for exchanging and distributing. (interpolation model and k mixture model
 finished.)
+6. write various pruning tools, distribution-based pruning is in plan, in order to reduce the
+n-gram model size after large web-content learning. (k mixture model done.)
+7. better fuzzy pinyin support. (?n/?ng done.)
+9. large web raw corpus training. (in progress.)
+
+== Finished Items:
 4. write n-gram sentence segment to bootstrap phrase generation. (ngseg done.)
 5. more flexible n-gram storage format for prune purpose. (flexible n-gram done.)
-6. write various pruning tools, distribution-based pruning is in plan, in order to reduce the
-n-gram model size after large web-content learning. (in progress.)
-9. large web raw corpus training. (in progress.)
 
 
 == tasks for sunpinyin backward compatibility:
