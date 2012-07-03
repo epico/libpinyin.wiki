@@ -22,5 +22,4 @@ b. or re-write a new n-gram class for back-off model.
 3. Back-off pinyin lookup algorithms.
 4. Entropy-based pruning. (maybe optional)
 
-Note: the above tasks are for sunpinyin backward compatibility, as some items are already
-partially implemented in sunpinyin, we will try to port it to libpinyin.
+Note: the above tasks are for sunpinyin backward compatibility, as some items are already partially implemented in sunpinyin, we will try to port it to libpinyin.
