@@ -11,17 +11,6 @@ Note: the task order is unimportant.
 9. large web raw corpus training. (in progress.)
 10. try to support fuzzy pinyin segment. (initial support done.)
 
-== Finished Items:
-1. Textual n-gram model format for exchanging and distributing. (interpolation model and k mixture model finished.)
-2. Dynamic adjust phrase positions according to the previous word. (done.)
-4. write n-gram sentence segment to bootstrap phrase generation. (ngseg done.)
-5. more flexible n-gram storage format for prune purpose. (flexible n-gram done.)
-6. write various pruning tools, distribution-based pruning is in plan, in order to reduce the
-n-gram model size after large web-content learning. (k mixture model done.)
-7. better fuzzy pinyin support. (?n/?ng done.)
-8. use get_surrendering_text to provide better words candidates. (pinyin_guess_sentence_with_prefix done.)
-
-
 == tasks for sunpinyin backward compatibility:
 
 1. support for bow value of back-off model.
