@@ -21,8 +21,6 @@ To access the information in the class PhraseItem.
 ** pinyin_get_phrase_length(instance, token, len);
 ** pinyin_get_n_pronunciation(instance, token, num);
 ** pinyin_get_nth_pronunciation(instance, token, nth, keys, freq);
-** pinyin_append_pronunciation(instance, token, keys, freq);
-** pinyin_remove_nth_pronunciation(instance, token, nth);
 ** pinyin_get_unigram_frequency(instance, token, freq);
 ** pinyin_get_phrase_string(instance, token, utf8_str);
 
