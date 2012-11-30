@@ -18,13 +18,12 @@ To hide the C++ methods from class ChewingKey.
 === expose methods in class PhraseItem;
 To access the information in the class PhraseItem.
 
-** pinyin_get_phrase_length(instance, token, len);
-** pinyin_get_n_pronunciation(instance, token, num);
-** pinyin_get_nth_pronunciation(instance, token, nth, keys, freq);
-** pinyin_get_unigram_frequency(instance, token, freq);
-** pinyin_get_phrase_string(instance, token, utf8_str);
+** pinyin_token_get_phrase(instance, token, len, utf8_str);
+** pinyin_token_get_n_pronunciation(instance, token, num);
+** pinyin_token_get_nth_pronunciation(instance, token, nth, keys, freq);
+** pinyin_token_get_unigram_frequency(instance, token, freq);
 
-** pinyin_add_unigram_frequency(instance, token, delta);
+** pinyin_token_add_unigram_frequency(instance, token, delta);
 
 
 === dropped methods
