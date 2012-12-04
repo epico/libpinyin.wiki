@@ -20,7 +20,7 @@ To access the information in the class PhraseItem.
 
 ** pinyin_token_get_phrase(instance, token, len, utf8_str);
 ** pinyin_token_get_n_pronunciation(instance, token, num);
-** pinyin_token_get_nth_pronunciation(instance, token, nth, keys, freq);
+** pinyin_token_get_nth_pronunciation(instance, token, nth, keys);
 ** pinyin_token_get_unigram_frequency(instance, token, freq);
 
 ** pinyin_token_add_unigram_frequency(instance, token, delta);
