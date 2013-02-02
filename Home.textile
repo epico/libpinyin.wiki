@@ -20,6 +20,6 @@ h2. Slide:
 
 [[http://www.slideshare.net/pengewu/libpinyin]]
 
-h2. Mirror of Downloads:
+h2. Downloads:
 
 [[http://sourceforge.net/projects/libpinyin/files/]]
