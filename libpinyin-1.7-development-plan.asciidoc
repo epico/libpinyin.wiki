@@ -2,4 +2,4 @@
 
 == remove pinyin tones from data files;
 
-== import sunpinyin dictionary;
+== import open-gram dictionary;
