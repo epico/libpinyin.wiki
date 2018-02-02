@@ -23,3 +23,7 @@ h2. Slide:
 h2. Downloads:
 
 [[http://sourceforge.net/projects/libpinyin/files/]]
+
+h2. Third Party Dictionary
+
+[[https://github.com/suokunlong/libpinyin-dict]]
