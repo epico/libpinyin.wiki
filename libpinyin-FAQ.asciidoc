@@ -1,0 +1,11 @@
+### Question: How to fix ibus-libpinyin crash or exit randomly?
+
+### Answer:
+
+There may be some corruption in user data.
+
+Please consider to clean user data by using the following command:
+
+`$rm ~/.cache/ibus/libpinyin/user.conf`
+
+Then re-login, it will work again.
